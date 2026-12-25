@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller output (rebuild with: py -m PyInstaller --noconfirm --clean Sahri.spec)
+build/
+dist/
+
+# Local tooling and editors
+.venv/
+.vscode/
+.idea/
+*.log
+
+# Workspace-only evidence (screenshots, scan reports) - not part of the app
+artifacts/
