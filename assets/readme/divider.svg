@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="40" y1="14" x2="1240" y2="14">
+      <stop offset="0" stop-color="#ffb24a" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#ffb24a" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#ffb24a" stop-opacity=".9"/>
+      <stop offset=".65" stop-color="#ffb24a" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#ffb24a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="14" x2="620" y2="14" stroke="url(#l)" stroke-width="1.5"/>
+  <line x1="660" y1="14" x2="1240" y2="14" stroke="url(#l)" stroke-width="1.5"/>
+  <g transform="translate(640 14)">
+    <rect x="-7" y="-7" width="14" height="14" rx="3" transform="rotate(45)" fill="#151617" stroke="#ffb24a" stroke-width="1.6"/>
+    <circle r="2.6" fill="#ffb24a"/>
+  </g>
+</svg>

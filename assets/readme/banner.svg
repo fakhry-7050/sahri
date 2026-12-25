@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Sahri — PC instrument panel: monitor, cleaner and local Agent, all on your PC">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#eae7e0" stroke-opacity=".04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="halo" cx=".09" cy=".4" r=".42">
+      <stop offset="0" stop-color="#ffb24a" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#ffb24a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="#111213"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#halo)"/>
+  <rect x=".75" y=".75" width="1278.5" height="318.5" rx="17.25" fill="none" stroke="#eae7e0" stroke-opacity=".09" stroke-width="1.5"/>
+
+  <!-- gauge mark (same drawing as the app icon) -->
+  <g transform="translate(72 70)">
+    <rect x="0" y="0" width="118" height="118" rx="28" fill="#151617" stroke="#eae7e0" stroke-opacity=".1"/>
+    <path d="M25 82a34 34 0 1 1 68 0" fill="none" stroke="#ffb24a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M59 82l19-26" stroke="#eae7e0" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="59" cy="82" r="7.5" fill="#eae7e0"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="226" y="130" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="94" font-weight="700" letter-spacing="14" fill="#eae7e0">SAHRI</text>
+  <text x="230" y="168" font-family="'Cascadia Mono', Consolas, monospace" font-size="19" letter-spacing="6" fill="#ffb24a">PC INSTRUMENT PANEL</text>
+
+  <!-- right column -->
+  <line x1="770" y1="76" x2="770" y2="244" stroke="#eae7e0" stroke-opacity=".12" stroke-width="1.5"/>
+  <text x="812" y="112" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="600" fill="#eae7e0">Monitor. Cleaner. Agent.</text>
+  <text x="812" y="146" font-family="'Cascadia Mono', Consolas, monospace" font-size="15.5" fill="#a9a59c">Live vitals, a whitelisted cleaner and a local</text>
+  <text x="812" y="170" font-family="'Cascadia Mono', Consolas, monospace" font-size="15.5" fill="#a9a59c">rule-based assistant — all on your PC.</text>
+
+  <!-- sparklines: CPU (amber) and memory (grey) -->
+  <g transform="translate(812 192)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <line x1="0" y1="58" x2="356" y2="58" stroke="#eae7e0" stroke-opacity=".1" stroke-width="1"/>
+    <polyline points="0,24 14,30 28,18 42,34 56,22 70,44 84,16 98,38 112,26 126,48 140,20 154,30 168,12 182,40 196,28 210,46 224,22 238,34 252,18 266,42 280,30 294,50 308,24 322,36 336,20 350,30 356,26" stroke="#ffb24a" stroke-width="2.4"/>
+    <polyline points="0,44 14,42 28,45 42,41 56,44 70,43 84,46 98,42 112,44 126,45 140,41 154,44 168,43 182,46 196,42 210,44 224,45 238,41 252,44 266,43 280,46 294,42 308,44 322,45 336,41 350,44 356,43" stroke="#eae7e0" stroke-opacity=".38" stroke-width="1.8"/>
+  </g>
+
+  <!-- bottom line -->
+  <text x="76" y="276" font-family="'Cascadia Mono', Consolas, monospace" font-size="13.5" letter-spacing="2.4" fill="#8f8b82">WINDOWS 10 / 11  ·  PYTHON 3.10+  ·  VANILLA JS  ·  NO CLOUD</text>
+  <g transform="translate(1132 266)">
+    <circle cx="7" cy="7" r="6" fill="#ffb24a"/>
+    <text x="22" y="12" font-family="'Cascadia Mono', Consolas, monospace" font-size="13.5" letter-spacing="2.4" fill="#ffb24a">ON YOUR PC</text>
+  </g>
+</svg>
